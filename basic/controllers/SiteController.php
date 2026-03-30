@@ -8,6 +8,7 @@ use yii\web\Controller;
 use yii\filters\AccessControl;
 use app\models\User;
 use app\models\Application;
+use app\models\LoginForm;
 use app\models\Review;
 
 class SiteController extends Controller
@@ -30,10 +31,10 @@ class SiteController extends Controller
 
     public function actionIndex()
     {
-        if (Yii::$app->user->isGuest) {
-            return $this->redirect(['login']);
-        }
-        return $this->redirect(['applications']);
+      // if (Yii::$app->user->isGuest) {
+       //     return $this->redirect(['login']);
+       // }
+        return $this->render('index');
     }
 
     public function actionLogin()
@@ -42,7 +43,7 @@ class SiteController extends Controller
             return $this->goHome();
         }
 
-        $model = new User();
+        $model = new LoginForm();
 
         //$model->scenario = 'login';
 

@@ -2,6 +2,7 @@
 // views/site/index.php
 
 use yii\helpers\Url;
+use yii\widgets\ActiveForm;
 
 $this->title = 'Главная';
 ?>
@@ -14,10 +15,10 @@ $this->title = 'Главная';
     <div class="slider-container">
         <div class="slider">
             <div class="slider-images">
-                <img src="/basic/web/images/slide1.jpg" alt="Слайд 1">
-                <img src="/basic/web/images/slide2.jpg" alt="Слайд 2">
-                <img src="/basic/web/images/slide3.jpg" alt="Слайд 3">
-                <img src="/basic/web/images/slide4.jpg" alt="Слайд 4">
+                <img src="<?= Url::to('@web/images/slider1.jpg') ?>" alt="Слайд 1">
+                <img src="<?= Url::to('@web/images/slider2.jpg') ?>" alt="Слайд 2">
+                <img src="<?= Url::to('@web/images/slider3.jpg') ?>" alt="Слайд 3">
+                <img src="<?= Url::to('@web/images/slider4.jpg') ?>" alt="Слайд 4">
             </div>
             <button class="slider-btn prev">‹</button>
             <button class="slider-btn next">›</button>
